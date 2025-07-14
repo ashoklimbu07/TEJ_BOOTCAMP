@@ -1,0 +1,12 @@
+{
+  "name": "00-reading-test-specs",
+  "version": "1.0.0",
+  "description": "<hr>",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "reading.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}

@@ -183,8 +183,8 @@ describe('looping over objects', () => {
     */
     it("skips properties of the object's prototype", () => {
       const alphabetPrototype = { c: 3 };
-      //   alphabet is a factory function
       function alphabet() {
+        //   alphabet is a factory function
         const instanceOfAlphabet = Object.create(alphabetPrototype);
         instanceOfAlphabet.a = 1;
         instanceOfAlphabet.b = 2;

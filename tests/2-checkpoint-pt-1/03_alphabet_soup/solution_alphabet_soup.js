@@ -7,7 +7,7 @@ function soup(phrase, characterBank) {
   }
   for (let char of phrase) {
     if (!bankCount[char]) return false;
-    bankCount[char]--;
+    bankCount[char]--; 
   }
 
   return true;
